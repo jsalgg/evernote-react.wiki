@@ -1,4 +1,4 @@
-
+![schema](https://raw.githubusercontent.com/jsalgg/evernote-react/master/Screen%20Shot%202021-05-21%20at%209.07.58%20AM.png)
 
 Table Structure for [dbdiagram](https://dbdiagram.io/d)
 
