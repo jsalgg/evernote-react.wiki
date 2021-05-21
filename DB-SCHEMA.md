@@ -1,6 +1,6 @@
 ![schema](https://github.com/jsalgg/evernote-react/blob/master/Screen%20Shot%202021-05-21%20at%2012.00.06%20PM.png?raw=true)
 
-Table Structure for [dbdiagram](https://dbdiagram.io/d)
+# Table Structure for [dbdiagram](https://dbdiagram.io/d)
 Table users as U {
   id int [pk, increment] // auto-increment
   username varcharacter
